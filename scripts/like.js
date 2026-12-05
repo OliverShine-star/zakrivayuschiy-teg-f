@@ -22,7 +22,17 @@ likeButtonArray.forEach((button, index) => {
 });
 
 function toggleIsLiked(heart, button) {
-  heart.classList.toggle('is-liked');
+  const isLiked = heart.classList.toggle('is-liked');
+  const card = heart.closest('.card');
+  const likeButton = card.querySelector('.card__like-button');
+  const iconButton = card.querySelector('.card__icon-button');
+
+  likeButton.setAttribute('aria-pressed', String(isLiked));
+  iconButton.setAttribute('aria-pressed', String(isLiked));
+  iconButton.setAttribute(
+    'aria-label',
+    isLiked ? 'Убрать отметку «нравится»' : 'Поставить отметку «нравится»'
+  );
   setButtonText(heart, button);
 }
 

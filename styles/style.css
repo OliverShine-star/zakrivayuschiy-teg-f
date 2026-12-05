@@ -1,16 +1,365 @@
-/* Здесь вы напишете основную часть стилей страницы.
+/* Стили авторского журнала об этапах обучения.
+   Технические классы card, card__like-button, card__icon-button, like-icon, is-liked и button__text
+   сохранены как точки интеграции с обязательными скриптами и анимацией проекта. */
 
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
-
-.page {
+.closing-tag-journal {
   min-inline-size: 320px;
-  min-block-size: 100dvb;
+  min-block-size: 100vh;
+  color: var(--main-color);
+  background-color: var(--background-color);
+  background-image: var(--page-background);
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: var(--main-font);
+  font-variation-settings: 'wght' var(--main-font-weight);
+}
+
+.layout-measure {
+  inline-size: var(--content-width);
+  margin-inline: auto;
+}
+
+.closing-tag-journal > svg[aria-hidden="true"][hidden] {
+  display: none;
+}
+
+.journal-masthead {
+  display: grid;
+  min-block-size: 368px;
+  place-items: center;
+  margin-block-start: 100px;
+  border: 2px solid var(--main-color);
+  background-color: #fff;
+}
+
+.journal-masthead__link {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  color: inherit;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.journal-masthead__link:hover .journal-masthead__heading,
+.journal-masthead__link:focus-visible .journal-masthead__heading {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.journal-masthead__link:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 8px;
+}
+
+.journal-masthead__symbol,
+.journal-masthead__heading {
+  font-family: var(--accent-font);
+  font-weight: 400;
+}
+
+.journal-masthead__symbol {
+  font-size: clamp(49px, 9vw, 65px);
+  line-height: 1;
+}
+
+.journal-masthead__heading {
+  font-size: clamp(14px, 2vw, 23px);
+}
+
+.milestone-stream__list {
+  display: grid;
+  gap: 50px;
+  padding-block-start: 98px;
+}
+
+.learning-memory {
+  overflow: hidden;
+  border: 2px solid var(--main-color);
+  background-color: #fff;
+}
+
+.learning-memory__heading {
+  display: flex;
+  min-block-size: 30px;
+  align-items: center;
+  padding: 4px 8px;
+  font-size: 18px;
+  font-variation-settings: 'wght' var(--title-font-weight);
+  line-height: 1.15;
+}
+
+.learning-memory__artwork {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+  margin-block: 2px;
+  border-block: 2px solid var(--main-color);
+  background-color: #d8d8d8;
+}
+
+.learning-memory__photo {
+  inline-size: 100%;
+  block-size: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.learning-memory__tag {
+  position: absolute;
+  inset-block-start: 25px;
+  inset-inline-end: 25px;
+  color: var(--card-label-color);
+  font-family: var(--accent-font);
+  font-size: 14px;
+  opacity: 0.5;
+  text-transform: uppercase;
+  mix-blend-mode: hard-light;
+}
+
+@supports ((-webkit-text-stroke: 1px #fff) or (text-stroke: 1px #fff)) {
+  .learning-memory__tag {
+    -webkit-text-stroke: 1px var(--card-label-stroke-color);
+    text-stroke: 1px var(--card-label-stroke-color);
+  }
+}
+
+@supports not ((-webkit-text-stroke: 1px #fff) or (text-stroke: 1px #fff)) {
+  .learning-memory__tag {
+    text-shadow: 1px 1px var(--card-label-stroke-color), -1px -1px var(--card-label-stroke-color),
+      1px -1px var(--card-label-stroke-color), -1px 1px var(--card-label-stroke-color);
+  }
+}
+
+.learning-memory__photo--beginning {
+  filter: contrast(1.05);
+}
+
+.learning-memory__photo--first-code {
+  filter: saturate(1.08);
+}
+
+.learning-memory__photo--first-success {
+  filter: brightness(1.05);
+}
+
+.learning-memory__photo--debugging {
+  filter: hue-rotate(3deg) contrast(1.05);
+}
+
+.learning-memory__photo--teamwork {
+  filter: saturate(0.92);
+}
+
+.learning-memory__photo--new-route {
+  filter: sepia(0.08);
+}
+
+.learning-memory__photo--pause {
+  filter: blur(0.4px);
+}
+
+.learning-memory__photo--current-stage {
+  filter: hue-rotate(-4deg);
+}
+
+.learning-memory__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 25px;
+  padding: 25px;
+}
+
+.learning-memory__reflection {
+  display: grid;
+  align-self: stretch;
+  gap: 25px;
+  font-size: 18px;
+  line-height: 21px;
+}
+
+.learning-memory__actions {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.learning-memory__heart-button {
+  display: grid;
+  inline-size: 39px;
+  block-size: 38px;
+  padding: 0;
+  margin-inline-end: 8px;
+  place-items: center;
+  border: 2px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.learning-memory__heart-button:focus {
+  outline: none;
+}
+
+.learning-memory__heart-button:focus-visible {
+  border-color: var(--accent-color);
+}
+
+.like-icon {
+  inline-size: 39px;
+  block-size: 36px;
+  overflow: visible;
+  transform-origin: center;
+}
+
+.interactive-control {
+  position: relative;
+  z-index: 0;
+  display: inline-flex;
+  min-block-size: 38px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 9px 17px;
+  border: 2px solid var(--main-color);
+  background-color: #fff;
+  color: var(--button-text-color);
+  font-family: var(--accent-font);
+  font-size: 14px;
+  line-height: 0.9;
+  text-align: center;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+  isolation: isolate;
+}
+
+.interactive-control::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-color: var(--main-color);
+  content: '';
+  translate: -100% 0;
+  transition: translate 0.5s ease-in-out;
+}
+
+.interactive-control:hover::before {
+  translate: 0 0;
+}
+
+.interactive-control:focus {
+  outline: none;
+}
+
+.interactive-control:focus-visible {
+  box-shadow: 2px 2px 0 var(--accent-color);
+}
+
+.interactive-control__text {
+  position: relative;
+  z-index: 1;
+  mix-blend-mode: difference;
+}
+
+.learning-memory__like-button {
+  inline-size: 130px;
+}
+
+.memory-save {
+  display: flex;
+  gap: 8px;
+  inline-size: fit-content;
+  min-block-size: 55px;
+  margin: 50px auto 100px;
+}
+.memory-save__icon {
+  inline-size: 21px;
+  block-size: 21px;
+  fill: currentColor;
+  mix-blend-mode: difference;
+}
+
+.memory-dialog__icon {
+  inline-size: 39px;
+  block-size: 39px;
+  fill: currentColor;
+}
+
+.memory-dialog {
+  inline-size: min(353px, calc(100vw - 40px));
+  padding: 30px;
+  border: 2px solid var(--main-color);
+  background-color: #fff;
+  color: var(--main-color);
+  font-family: var(--accent-font);
+}
+
+.memory-dialog:not([open]) {
+  display: none;
+}
+
+.memory-dialog[open] {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.memory-dialog::backdrop {
+  background: rgb(0 0 0 / 75%);
+}
+
+.memory-dialog__content {
+  display: grid;
+  grid-template-columns: 39px 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.memory-dialog__title {
+  font-size: 14px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.memory-dialog__form {
+  grid-column: 1 / -1;
+}
+
+.memory-dialog__confirm {
+  inline-size: 100%;
+}
+
+@media (width <= 375px) {
+  .journal-masthead {
+    min-block-size: 327px;
+    margin-block-start: 100px;
+  }
+  .milestone-stream__list {
+    padding-block-start: 100px;
+  }
+  .memory-save {
+    flex-direction: column;
+    inline-size: 312px;
+    min-block-size: 84px;
+    padding: 15px 20px;
+  }
+  .memory-save__icon {
+    inline-size: 28px;
+    block-size: 28px;
+  }
+  .memory-dialog[open] {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

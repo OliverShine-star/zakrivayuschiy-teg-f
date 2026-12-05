@@ -1,18 +1,740 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="#e7e7e7" name="theme-color" />
+    <title>Закрывающий тег — мой путь в вёрстке</title>
+    <link href="images/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="images/favicon.ico" rel="icon" sizes="any" />
+    <link href="images/favicon.png" rel="apple-touch-icon" sizes="180x180" />
+    <link href="fonts/fonts.css" rel="stylesheet" />
+    <link href="styles/globals.css" rel="stylesheet" />
+    <link href="styles/variables.css" rel="stylesheet" />
+    <link href="styles/style.css" rel="stylesheet" />
+    <link href="styles/animations.css" rel="stylesheet" />
   </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
-    <script src="./scripts/like.js"></script>
+  <body class="closing-tag-journal">
+    <svg aria-hidden="true" hidden>
+      <symbol id="floppy-local-fallback" viewBox="0 0 21 21">
+        <path
+          d="M0 0h1.615v1.615H0zm0 1.615h1.615V3.23H0zM0 3.23h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.615h1.615v1.615H0zm0 1.615h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.615h1.615v1.615H0zm0 1.615h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.615h1.615V21H0zM17.77-.001v1.615h-1.615V-.001zM16.154 0v1.615h-1.615V0zm-1.615 0v1.615h-1.615V0zm-1.616 0v1.615h-1.615V0zm-1.615 0v1.615H9.693V0zM9.692 0v1.615H8.077V0zM8.077 0v1.615H6.462V0zM6.462 0v1.615H4.847V0zM4.846 0v1.615H3.231V0zM3.23.001v1.615H1.615V.001zm16.155 1.614V3.23H17.77V1.615zM4.846 3.23v1.615H3.231V3.23zm0-1.615V3.23H3.231V1.615zm0 3.231v1.615H3.231V4.846zM16.154 3.23v1.615h-1.615V3.23zm0-1.615V3.23h-1.615V1.615zm0 3.231v1.615h-1.615V4.846zM12.923 3.23v1.615h-1.615V3.23zm0-1.615V3.23h-1.615V1.615zm0 3.231v1.615h-1.615V4.846zm3.231 1.616v1.615h-1.615V6.462zm-1.615 0v1.615h-1.615V6.462zm-1.616 0v1.615h-1.615V6.462zm-1.615 0v1.615H9.693V6.462zm-1.616 0v1.615H8.077V6.462zm-1.615 0v1.615H6.462V6.462zm-1.615 0v1.615H4.847V6.462zm-1.616 0v1.615H3.231V6.462zm12.924 4.845v1.615h-1.615v-1.615zm-1.616.001v1.615h-1.615v-1.615zm-1.615 0v1.615h-1.615v-1.615zm-1.616 0v1.615h-1.615v-1.615zm-1.615 0v1.615H9.693v-1.615zm-1.616 0v1.615H8.077v-1.615zm-1.615 0v1.615H6.462v-1.615zm-1.615 0v1.615H4.847v-1.615zm-1.616 0v1.615H3.231v-1.615zm12.924 1.614v1.615h-1.615v-1.615zm-12.924.001v1.615H3.231v-1.615zm12.924 1.614v1.615h-1.615v-1.615zm-12.924.001v1.615H3.231v-1.615zm12.924 1.615v1.615h-1.615v-1.615zm-12.924.001v1.615H3.231v-1.615zm0 1.616v1.615H3.231V17.77zm12.924-.001v1.615h-1.615v-1.615zm1.615 1.616V21H17.77v-1.615zm-1.615-.001v1.615h-1.615v-1.615zm-1.616.001V21h-1.615v-1.615zm-1.615 0V21h-1.615v-1.615zm-1.616 0V21h-1.615v-1.615zm-1.615 0V21H9.693v-1.615zm-1.616 0V21H8.077v-1.615zm-1.615 0V21H6.462v-1.615zm-1.615 0V21H4.847v-1.615zm-1.616 0V21H3.231v-1.615zm-1.616.001v1.615H1.615v-1.615zM21 21h-1.615v-1.615H21zm0-1.615h-1.615V17.77H21zm0-1.615h-1.615v-1.615H21zm0-1.616h-1.615v-1.615H21zm0-1.616h-1.615v-1.615H21zm0-1.615h-1.615v-1.615H21zm0-1.615h-1.615V9.693H21zm0-1.616h-1.615V8.077H21zm0-1.615h-1.615V6.462H21zm0-1.615h-1.615V4.847H21zm0-1.616h-1.615V3.231H21z"
+          fill="currentColor"
+        ></path>
+      </symbol>
+    </svg>
+    <header class="journal-masthead layout-measure">
+      <a
+        aria-label="Закрывающий тег — перейти к началу журнала"
+        class="journal-masthead__link"
+        href="#top"
+      >
+        <span aria-hidden="true" class="journal-masthead__symbol">
+          &lt;/HTML&gt;
+        </span>
+        <h1 class="journal-masthead__heading">закрывающий тег</h1>
+      </a>
+    </header>
+    <main class="journal-main layout-measure" id="top">
+      <section
+        aria-labelledby="milestone-stream-heading"
+        class="milestone-stream"
+      >
+        <h2 class="visually-hidden" id="milestone-stream-heading">
+          Восемь этапов моего обучения веб-вёрстке
+        </h2>
+        <ol class="milestone-stream__list">
+          <li class="milestone-stream__entry">
+            <article
+              aria-labelledby="memory-heading-01"
+              class="learning-memory card"
+            >
+              <h2 class="learning-memory__heading" id="memory-heading-01">
+                Фритрек и нулевой спринт: Подготовка к работе
+              </h2>
+              <div class="learning-memory__artwork">
+                <img
+                  alt="Мужчина печатает на ноутбуке с пустым экраном"
+                  class="learning-memory__photo learning-memory__photo--beginning"
+                  loading="lazy"
+                  src="./images/card-new-01.webp"
+                />
+                <span class="learning-memory__tag"> старт </span>
+              </div>
+              <div class="learning-memory__copy">
+                <div class="learning-memory__reflection">
+                  <p>
+                    Это было самое начало пути. На этом этапе важно было
+                    проникнуться основами и настроиться на учёбу. И, возможно,
+                    подумать, как новые знания могут повлиять на ваше будущее.
+                  </p>
+                  <p>
+                    Я пришёл на обучение с нулевым опытом. Вначале многое было
+                    новым, поэтому я просто старался шаг за шагом привыкнуть к
+                    вёрстке и не ждать, что сразу буду знать всё.
+                  </p>
+                </div>
+                <div class="learning-memory__actions">
+                  <button
+                    aria-label="Поставить отметку «нравится»"
+                    aria-pressed="false"
+                    class="learning-memory__heart-button card__icon-button"
+                    type="button"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="like-icon"
+                      viewBox="0 0 39 36"
+                    >
+                      <g class="heart">
+                        <path
+                          class="contour"
+                          d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z"
+                          fill="var(--contour-color)"
+                        ></path>
+                        <path
+                          class="main-body"
+                          d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z"
+                          fill="transparent"
+                        ></path>
+                        <path
+                          class="core"
+                          d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z"
+                          fill="transparent"
+                        ></path>
+                      </g>
+                      <path
+                        class="sparks"
+                        d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z"
+                        fill="var(--animation-fill-color)"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    aria-pressed="false"
+                    class="interactive-control learning-memory__like-button card__like-button"
+                    type="button"
+                  >
+                    <span class="interactive-control__text button__text">
+                      Like
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="milestone-stream__entry">
+            <article
+              aria-labelledby="memory-heading-02"
+              class="learning-memory card"
+            >
+              <h2 class="learning-memory__heading" id="memory-heading-02">
+                1 спринт: Я — чистый лист
+              </h2>
+              <div class="learning-memory__artwork">
+                <img
+                  alt="Мужчина программирует за компьютером с несколькими мониторами"
+                  class="learning-memory__photo learning-memory__photo--first-code"
+                  loading="lazy"
+                  src="./images/card-new-02.webp"
+                />
+                <span class="learning-memory__tag"> решаюсь </span>
+              </div>
+              <div class="learning-memory__copy">
+                <div class="learning-memory__reflection">
+                  <p>
+                    На первых этапах мы работали со страхами и сомнениями,
+                    которые часто испытывают новички. Один из них — страх перед
+                    чистым листом. Это, конечно же, намного сложнее, чем боязнь
+                    куска бумаги. Часто за этим ощущением скрываются более
+                    глубокие вопросы: с чего начать? а вдруг будет слишком
+                    сложно? что, если я не справлюсь?
+                  </p>
+                  <p>
+                    Самым трудным для меня оказалось разобраться с кодом.
+                    Сначала я не всегда понимал, как всё устроено, но постепенно
+                    стал внимательнее читать строки и искать, что за что
+                    отвечает.
+                  </p>
+                </div>
+                <div class="learning-memory__actions">
+                  <button
+                    aria-label="Поставить отметку «нравится»"
+                    aria-pressed="false"
+                    class="learning-memory__heart-button card__icon-button"
+                    type="button"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="like-icon"
+                      viewBox="0 0 39 36"
+                    >
+                      <g class="heart">
+                        <path
+                          class="contour"
+                          d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z"
+                          fill="var(--contour-color)"
+                        ></path>
+                        <path
+                          class="main-body"
+                          d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z"
+                          fill="transparent"
+                        ></path>
+                        <path
+                          class="core"
+                          d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z"
+                          fill="transparent"
+                        ></path>
+                      </g>
+                      <path
+                        class="sparks"
+                        d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z"
+                        fill="var(--animation-fill-color)"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    aria-pressed="false"
+                    class="interactive-control learning-memory__like-button card__like-button"
+                    type="button"
+                  >
+                    <span class="interactive-control__text button__text">
+                      Like
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="milestone-stream__entry">
+            <article
+              aria-labelledby="memory-heading-03"
+              class="learning-memory card"
+            >
+              <h2 class="learning-memory__heading" id="memory-heading-03">
+                1 спринт: А если не получится?
+              </h2>
+              <div class="learning-memory__artwork">
+                <img
+                  alt="Улыбающийся программист рядом с экраном с открытым кодом"
+                  class="learning-memory__photo learning-memory__photo--first-success"
+                  loading="lazy"
+                  src="./images/card-new-03.webp"
+                />
+                <span class="learning-memory__tag"> первый успех </span>
+              </div>
+              <div class="learning-memory__copy">
+                <div class="learning-memory__reflection">
+                  <p>
+                    Первый проект — позади! Но это всё ещё самое начало пути.
+                    Радость могла быстро померкнуть и смениться ожиданием
+                    провала. Или вы, наоборот, могли вдохновиться успехами и
+                    поверить в себя.
+                  </p>
+                  <p>
+                    Меня особенно порадовало, когда всё заработало. Я увидел
+                    результат на экране и понял, что мои попытки разобраться с
+                    кодом не прошли зря.
+                  </p>
+                </div>
+                <div class="learning-memory__actions">
+                  <button
+                    aria-label="Поставить отметку «нравится»"
+                    aria-pressed="false"
+                    class="learning-memory__heart-button card__icon-button"
+                    type="button"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="like-icon"
+                      viewBox="0 0 39 36"
+                    >
+                      <g class="heart">
+                        <path
+                          class="contour"
+                          d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z"
+                          fill="var(--contour-color)"
+                        ></path>
+                        <path
+                          class="main-body"
+                          d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z"
+                          fill="transparent"
+                        ></path>
+                        <path
+                          class="core"
+                          d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z"
+                          fill="transparent"
+                        ></path>
+                      </g>
+                      <path
+                        class="sparks"
+                        d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z"
+                        fill="var(--animation-fill-color)"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    aria-pressed="false"
+                    class="interactive-control learning-memory__like-button card__like-button"
+                    type="button"
+                  >
+                    <span class="interactive-control__text button__text">
+                      Like
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="milestone-stream__entry">
+            <article
+              aria-labelledby="memory-heading-04"
+              class="learning-memory card"
+            >
+              <h2 class="learning-memory__heading" id="memory-heading-04">
+                2 спринт: Погоня за идеалом
+              </h2>
+              <div class="learning-memory__artwork">
+                <img
+                  alt="Исходный код и панель отладки на экране ноутбука"
+                  class="learning-memory__photo learning-memory__photo--debugging"
+                  loading="lazy"
+                  src="./images/card-new-04.webp"
+                />
+                <span class="learning-memory__tag"> баланс </span>
+              </div>
+              <div class="learning-memory__copy">
+                <div class="learning-memory__reflection">
+                  <p>
+                    На этом этапе вы уже достаточно разбирались в основах
+                    вёрстки, чтобы понять, как много ещё впереди. Вы могли
+                    попытаться погнаться за идеалом и понять, что он недостижим.
+                    А, может, вы вовсе и не подвержены перфекционизму и вместо
+                    того, чтобы сделать идеально, старались просто сделать.
+                  </p>
+                  <p>
+                    Код не всегда становился понятным с первого взгляда. Я
+                    учился не требовать от себя мгновенного ответа на каждый
+                    вопрос и продолжать разбираться постепенно.
+                  </p>
+                </div>
+                <div class="learning-memory__actions">
+                  <button
+                    aria-label="Поставить отметку «нравится»"
+                    aria-pressed="false"
+                    class="learning-memory__heart-button card__icon-button"
+                    type="button"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="like-icon"
+                      viewBox="0 0 39 36"
+                    >
+                      <g class="heart">
+                        <path
+                          class="contour"
+                          d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z"
+                          fill="var(--contour-color)"
+                        ></path>
+                        <path
+                          class="main-body"
+                          d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z"
+                          fill="transparent"
+                        ></path>
+                        <path
+                          class="core"
+                          d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z"
+                          fill="transparent"
+                        ></path>
+                      </g>
+                      <path
+                        class="sparks"
+                        d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z"
+                        fill="var(--animation-fill-color)"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    aria-pressed="false"
+                    class="interactive-control learning-memory__like-button card__like-button"
+                    type="button"
+                  >
+                    <span class="interactive-control__text button__text">
+                      Like
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="milestone-stream__entry">
+            <article
+              aria-labelledby="memory-heading-05"
+              class="learning-memory card"
+            >
+              <h2 class="learning-memory__heading" id="memory-heading-05">
+                2 спринт: О тех, кто рядом
+              </h2>
+              <div class="learning-memory__artwork">
+                <img
+                  alt="Два мужчины обсуждают код у компьютерных экранов"
+                  class="learning-memory__photo learning-memory__photo--teamwork"
+                  loading="lazy"
+                  src="./images/card-new-05.webp"
+                />
+                <span class="learning-memory__tag"> вместе </span>
+              </div>
+              <div class="learning-memory__copy">
+                <div class="learning-memory__reflection">
+                  <p>
+                    Всё это время вы были не одиноки (хотя, возможно, иногда и
+                    чувствовали, что одни против целого мира). Вас окружали
+                    одногруппники, команда сопровождения и просто близкие люди,
+                    которым можно пожаловаться, если очередной макет просто так
+                    не поддавался. Осваивать что-то новое легче, когда рядом
+                    есть единомышленники, не правда ли?
+                  </p>
+                  <p>
+                    Я начинал с нуля, поэтому мне важно помнить: не разобраться
+                    в коде сразу — нормально. Это не повод бросать учёбу, а
+                    часть пути, который я прохожу шаг за шагом.
+                  </p>
+                </div>
+                <div class="learning-memory__actions">
+                  <button
+                    aria-label="Поставить отметку «нравится»"
+                    aria-pressed="false"
+                    class="learning-memory__heart-button card__icon-button"
+                    type="button"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="like-icon"
+                      viewBox="0 0 39 36"
+                    >
+                      <g class="heart">
+                        <path
+                          class="contour"
+                          d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z"
+                          fill="var(--contour-color)"
+                        ></path>
+                        <path
+                          class="main-body"
+                          d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z"
+                          fill="transparent"
+                        ></path>
+                        <path
+                          class="core"
+                          d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z"
+                          fill="transparent"
+                        ></path>
+                      </g>
+                      <path
+                        class="sparks"
+                        d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z"
+                        fill="var(--animation-fill-color)"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    aria-pressed="false"
+                    class="interactive-control learning-memory__like-button card__like-button"
+                    type="button"
+                  >
+                    <span class="interactive-control__text button__text">
+                      Like
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="milestone-stream__entry">
+            <article
+              aria-labelledby="memory-heading-06"
+              class="learning-memory card"
+            >
+              <h2 class="learning-memory__heading" id="memory-heading-06">
+                3 спринт: Обходные стратегии
+              </h2>
+              <div class="learning-memory__artwork">
+                <img
+                  alt="Мужчина изучает цветной код на экране ноутбука"
+                  class="learning-memory__photo learning-memory__photo--new-route"
+                  loading="lazy"
+                  src="./images/card-new-06.webp"
+                />
+                <span class="learning-memory__tag"> новый маршрут </span>
+              </div>
+              <div class="learning-memory__copy">
+                <div class="learning-memory__reflection">
+                  <p>
+                    На этом курсе вы постоянно решали разные задачи. В какой-то
+                    момент вам могло показаться, что решения просто иссякли.
+                    Значит, пришло время посмотреть на задачу под другим углом.
+                  </p>
+                  <p>
+                    Когда с кодом трудно, я напоминаю себе, что можно двигаться
+                    дальше постепенно. Необязательно понимать всё с первой
+                    попытки — достаточно продолжать учиться и пробовать.
+                  </p>
+                </div>
+                <div class="learning-memory__actions">
+                  <button
+                    aria-label="Поставить отметку «нравится»"
+                    aria-pressed="false"
+                    class="learning-memory__heart-button card__icon-button"
+                    type="button"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="like-icon"
+                      viewBox="0 0 39 36"
+                    >
+                      <g class="heart">
+                        <path
+                          class="contour"
+                          d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z"
+                          fill="var(--contour-color)"
+                        ></path>
+                        <path
+                          class="main-body"
+                          d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z"
+                          fill="transparent"
+                        ></path>
+                        <path
+                          class="core"
+                          d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z"
+                          fill="transparent"
+                        ></path>
+                      </g>
+                      <path
+                        class="sparks"
+                        d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z"
+                        fill="var(--animation-fill-color)"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    aria-pressed="false"
+                    class="interactive-control learning-memory__like-button card__like-button"
+                    type="button"
+                  >
+                    <span class="interactive-control__text button__text">
+                      Like
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="milestone-stream__entry">
+            <article
+              aria-labelledby="memory-heading-07"
+              class="learning-memory card"
+            >
+              <h2 class="learning-memory__heading" id="memory-heading-07">
+                3 спринт: Когда опускаются руки
+              </h2>
+              <div class="learning-memory__artwork">
+                <img
+                  alt="Уставший мужчина закрывает глаза за компьютером"
+                  class="learning-memory__photo learning-memory__photo--pause"
+                  loading="lazy"
+                  src="./images/card-new-07.webp"
+                />
+                <span class="learning-memory__tag"> передышка </span>
+              </div>
+              <div class="learning-memory__copy">
+                <div class="learning-memory__reflection">
+                  <p>
+                    Во время учёбы часто возникает чувство, когда не знаешь, за
+                    что хвататься. Вроде и проектную пора сдавать, и задачи
+                    хочется порешать, и в теории получше разобраться, и жизнь не
+                    забыть пожить. В такие моменты очень нужна концентрация.
+                    Вспомните, откуда вы её черпали.
+                  </p>
+                  <p>
+                    Сейчас я уже на четвёртом спринте. Я начинал с нуля, и
+                    разобраться с кодом было для меня самым трудным; пройденный
+                    путь помогает видеть, что я двигаюсь вперёд.
+                  </p>
+                </div>
+                <div class="learning-memory__actions">
+                  <button
+                    aria-label="Поставить отметку «нравится»"
+                    aria-pressed="false"
+                    class="learning-memory__heart-button card__icon-button"
+                    type="button"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="like-icon"
+                      viewBox="0 0 39 36"
+                    >
+                      <g class="heart">
+                        <path
+                          class="contour"
+                          d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z"
+                          fill="var(--contour-color)"
+                        ></path>
+                        <path
+                          class="main-body"
+                          d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z"
+                          fill="transparent"
+                        ></path>
+                        <path
+                          class="core"
+                          d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z"
+                          fill="transparent"
+                        ></path>
+                      </g>
+                      <path
+                        class="sparks"
+                        d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z"
+                        fill="var(--animation-fill-color)"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    aria-pressed="false"
+                    class="interactive-control learning-memory__like-button card__like-button"
+                    type="button"
+                  >
+                    <span class="interactive-control__text button__text">
+                      Like
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li class="milestone-stream__entry">
+            <article
+              aria-labelledby="memory-heading-08"
+              class="learning-memory card"
+            >
+              <h2 class="learning-memory__heading" id="memory-heading-08">
+                «Сейчас я здесь»
+              </h2>
+              <div class="learning-memory__artwork">
+                <img
+                  alt="Мужчина работает за двумя мониторами с кодом"
+                  class="learning-memory__photo learning-memory__photo--current-stage"
+                  loading="lazy"
+                  src="./images/card-new-08.webp"
+                />
+                <span class="learning-memory__tag"> иду дальше </span>
+              </div>
+              <div class="learning-memory__copy">
+                <div class="learning-memory__reflection">
+                  <p>
+                    Сейчас вы уже очень много знаете о вёрстке. Но это только
+                    начало. Во-первых, впереди ещё много материала про
+                    «красотищу». Во-вторых, с окончанием курса учёба не
+                    заканчивается. Вёрстка — это целый мир. И этот мир постоянно
+                    меняется. Познать его полностью не получится, но это тот
+                    случай, когда важен сам процесс познания. Ведь часто путь —
+                    и есть результат.
+                  </p>
+                  <p>
+                    Сейчас я прохожу четвёртый спринт. Я начинал с нуля, а самым
+                    большим вызовом для меня стал код. Особенно радует момент,
+                    когда всё наконец работает — ради этого хочется продолжать.
+                  </p>
+                </div>
+                <div class="learning-memory__actions">
+                  <button
+                    aria-label="Поставить отметку «нравится»"
+                    aria-pressed="false"
+                    class="learning-memory__heart-button card__icon-button"
+                    type="button"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="like-icon"
+                      viewBox="0 0 39 36"
+                    >
+                      <g class="heart">
+                        <path
+                          class="contour"
+                          d="M12 6H9V9H12V6ZM15 6H12V9H15V6ZM9 9H6V12H9V9ZM9 12H6V15H9V12ZM9 15H6V18H9V15ZM18 6H15V9H18V6ZM12 18H9V21H12V18ZM15 21H12V24H15V21ZM18 24H15V27H18V24ZM27 6H30V9H27V6ZM24 6H27V9H24V6ZM30 9H33V12H30V9ZM30 12H33V15H30V12ZM30 15H33V18H30V15ZM21 6H24V9H21V6ZM27 18H30V21H27V18ZM24 21H27V24H24V21ZM21 24H24V27H21V24ZM21 27H18V30H21V27ZM21 9H18V12H21V9Z"
+                          fill="var(--contour-color)"
+                        ></path>
+                        <path
+                          class="main-body"
+                          d="M12 9H9V12H12V9ZM15 12H12V15H15V12ZM18 9H15V12H18V9ZM12 15H9V18H12V15ZM15 15H12V18H15V15ZM15 18H12V21H15V18ZM18 12H15V15H18V12ZM18 21H15V24H18V21ZM18 18H15V21H18V18ZM27 9H30V12H27V9ZM24 9H27V12H24V9ZM27 12H30V15H27V12ZM24 12H27V15H24V12ZM21 9H24V12H21V9ZM27 15H30V18H27V15ZM24 15H27V18H24V15ZM24 18H27V21H24V18ZM21 12H24V15H21V12ZM21 21H24V24H21V21ZM21 18H24V21H21V18ZM21 21H18V24H21V21ZM21 24H18V27H21V24Z"
+                          fill="transparent"
+                        ></path>
+                        <path
+                          class="core"
+                          d="M18 15H15V18H18V15ZM21 15H24V18H21V15ZM21 15H18V18H21V15ZM21 12H18V15H21V12ZM21 18H18V21H21V18Z"
+                          fill="transparent"
+                        ></path>
+                      </g>
+                      <path
+                        class="sparks"
+                        d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z"
+                        fill="var(--animation-fill-color)"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    aria-pressed="false"
+                    class="interactive-control learning-memory__like-button card__like-button"
+                    type="button"
+                  >
+                    <span class="interactive-control__text button__text">
+                      Like
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </section>
+      <button
+        aria-controls="memory-dialog"
+        aria-haspopup="dialog"
+        class="interactive-control memory-save save-button"
+        type="button"
+      >
+        <svg aria-hidden="true" class="memory-save__icon" viewBox="0 0 21 21">
+          <use href="./svg/icons.svg#floppy"></use>
+
+          <use href="#floppy-local-fallback"></use>
+        </svg>
+        <span class="interactive-control__text button__text">
+          Сохранить на память
+        </span>
+      </button>
+    </main>
+    <dialog
+      aria-labelledby="dialog-title"
+      class="memory-dialog"
+      id="memory-dialog"
+    >
+      <div class="memory-dialog__content">
+        <svg aria-hidden="true" class="memory-dialog__icon" viewBox="0 0 21 21">
+          <use href="./svg/icons.svg#floppy"></use>
+
+          <use href="#floppy-local-fallback"></use>
+        </svg>
+        <p class="memory-dialog__title" id="dialog-title">
+          Вставьте дискету, чтобы продолжить
+        </p>
+      </div>
+      <form class="memory-dialog__form" method="dialog">
+        <button
+          class="interactive-control memory-dialog__confirm"
+          type="submit"
+        >
+          <span class="interactive-control__text button__text"> ОК </span>
+        </button>
+      </form>
+    </dialog>
+    <script defer="" src="scripts/like.js"></script>
+    <script defer="" src="scripts/dialog.js"></script>
   </body>
 </html>
