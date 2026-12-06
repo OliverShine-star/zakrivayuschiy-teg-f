@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
   <head>
     <meta charset="utf-8" />
@@ -9,20 +9,12 @@
     <link href="images/favicon.ico" rel="icon" sizes="any" />
     <link href="images/favicon.png" rel="apple-touch-icon" sizes="180x180" />
     <link href="fonts/fonts.css" rel="stylesheet" />
-    <link href="styles/globals.css" rel="stylesheet" />
     <link href="styles/variables.css" rel="stylesheet" />
+    <link href="styles/globals.css" rel="stylesheet" />
     <link href="styles/style.css" rel="stylesheet" />
     <link href="styles/animations.css" rel="stylesheet" />
   </head>
   <body class="closing-tag-journal">
-    <svg aria-hidden="true" hidden>
-      <symbol id="floppy-local-fallback" viewBox="0 0 21 21">
-        <path
-          d="M0 0h1.615v1.615H0zm0 1.615h1.615V3.23H0zM0 3.23h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.615h1.615v1.615H0zm0 1.615h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.615h1.615v1.615H0zm0 1.615h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.616h1.615v1.615H0zm0 1.615h1.615V21H0zM17.77-.001v1.615h-1.615V-.001zM16.154 0v1.615h-1.615V0zm-1.615 0v1.615h-1.615V0zm-1.616 0v1.615h-1.615V0zm-1.615 0v1.615H9.693V0zM9.692 0v1.615H8.077V0zM8.077 0v1.615H6.462V0zM6.462 0v1.615H4.847V0zM4.846 0v1.615H3.231V0zM3.23.001v1.615H1.615V.001zm16.155 1.614V3.23H17.77V1.615zM4.846 3.23v1.615H3.231V3.23zm0-1.615V3.23H3.231V1.615zm0 3.231v1.615H3.231V4.846zM16.154 3.23v1.615h-1.615V3.23zm0-1.615V3.23h-1.615V1.615zm0 3.231v1.615h-1.615V4.846zM12.923 3.23v1.615h-1.615V3.23zm0-1.615V3.23h-1.615V1.615zm0 3.231v1.615h-1.615V4.846zm3.231 1.616v1.615h-1.615V6.462zm-1.615 0v1.615h-1.615V6.462zm-1.616 0v1.615h-1.615V6.462zm-1.615 0v1.615H9.693V6.462zm-1.616 0v1.615H8.077V6.462zm-1.615 0v1.615H6.462V6.462zm-1.615 0v1.615H4.847V6.462zm-1.616 0v1.615H3.231V6.462zm12.924 4.845v1.615h-1.615v-1.615zm-1.616.001v1.615h-1.615v-1.615zm-1.615 0v1.615h-1.615v-1.615zm-1.616 0v1.615h-1.615v-1.615zm-1.615 0v1.615H9.693v-1.615zm-1.616 0v1.615H8.077v-1.615zm-1.615 0v1.615H6.462v-1.615zm-1.615 0v1.615H4.847v-1.615zm-1.616 0v1.615H3.231v-1.615zm12.924 1.614v1.615h-1.615v-1.615zm-12.924.001v1.615H3.231v-1.615zm12.924 1.614v1.615h-1.615v-1.615zm-12.924.001v1.615H3.231v-1.615zm12.924 1.615v1.615h-1.615v-1.615zm-12.924.001v1.615H3.231v-1.615zm0 1.616v1.615H3.231V17.77zm12.924-.001v1.615h-1.615v-1.615zm1.615 1.616V21H17.77v-1.615zm-1.615-.001v1.615h-1.615v-1.615zm-1.616.001V21h-1.615v-1.615zm-1.615 0V21h-1.615v-1.615zm-1.616 0V21h-1.615v-1.615zm-1.615 0V21H9.693v-1.615zm-1.616 0V21H8.077v-1.615zm-1.615 0V21H6.462v-1.615zm-1.615 0V21H4.847v-1.615zm-1.616 0V21H3.231v-1.615zm-1.616.001v1.615H1.615v-1.615zM21 21h-1.615v-1.615H21zm0-1.615h-1.615V17.77H21zm0-1.615h-1.615v-1.615H21zm0-1.616h-1.615v-1.615H21zm0-1.616h-1.615v-1.615H21zm0-1.615h-1.615v-1.615H21zm0-1.615h-1.615V9.693H21zm0-1.616h-1.615V8.077H21zm0-1.615h-1.615V6.462H21zm0-1.615h-1.615V4.847H21zm0-1.616h-1.615V3.231H21z"
-          fill="currentColor"
-        ></path>
-      </symbol>
-    </svg>
     <header class="journal-masthead layout-measure">
       <a
         aria-label="Закрывающий тег — перейти к началу журнала"
@@ -43,7 +35,7 @@
         <h2 class="visually-hidden" id="milestone-stream-heading">
           Восемь этапов моего обучения веб-вёрстке
         </h2>
-        <ol class="milestone-stream__list">
+        <ul class="milestone-stream__list">
           <li class="milestone-stream__entry">
             <article
               aria-labelledby="memory-heading-01"
@@ -692,7 +684,7 @@
               </div>
             </article>
           </li>
-        </ol>
+        </ul>
       </section>
       <button
         aria-controls="memory-dialog"
@@ -702,8 +694,6 @@
       >
         <svg aria-hidden="true" class="memory-save__icon" viewBox="0 0 21 21">
           <use href="./svg/icons.svg#floppy"></use>
-
-          <use href="#floppy-local-fallback"></use>
         </svg>
         <span class="interactive-control__text button__text">
           Сохранить на память
@@ -718,8 +708,6 @@
       <div class="memory-dialog__content">
         <svg aria-hidden="true" class="memory-dialog__icon" viewBox="0 0 21 21">
           <use href="./svg/icons.svg#floppy"></use>
-
-          <use href="#floppy-local-fallback"></use>
         </svg>
         <p class="memory-dialog__title" id="dialog-title">
           Вставьте дискету, чтобы продолжить
